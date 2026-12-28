@@ -1,8 +1,8 @@
 {
   "region": "İstanbul Avrupa",
-  "updatedAt": "2026-12-28T11:27:41.723Z",
-  "lastAttemptAt": "2026-12-28T11:27:41.723Z",
-  "priceDate": "2026-12-28",
+  "updatedAt": "2026-12-28T22:26:59.533Z",
+  "lastAttemptAt": "2026-12-28T22:26:59.533Z",
+  "priceDate": "2026-12-29",
   "source": "Doviz.com dağıtıcı tablosu",
   "sourceUrl": "https://www.doviz.com/akaryakit-fiyatlari",
   "status": "ok",
@@ -13,7 +13,7 @@
     "officialUrl": "https://www.shell.com.tr/suruculer/shell-yakitlari/akaryakit-pompa-satis-fiyatlari.html"
   },
   "opet": {
-    "diesel": 89.19,
+    "diesel": 89.29,
     "product": "OPET Motorin",
     "updated": true,
     "officialUrl": "https://www.opet.com.tr/akaryakit-fiyatlari/istanbul-avrupa"
