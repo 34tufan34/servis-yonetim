@@ -1,13 +1,13 @@
 {
   "region": "İstanbul Avrupa",
-  "updatedAt": "2026-12-29T23:36:16.243Z",
-  "lastAttemptAt": "2026-12-29T23:36:16.243Z",
+  "updatedAt": "2026-12-30T06:22:13.055Z",
+  "lastAttemptAt": "2026-12-30T06:22:13.055Z",
   "priceDate": "2026-12-30",
   "source": "Doviz.com dağıtıcı tablosu",
   "sourceUrl": "https://www.doviz.com/akaryakit-fiyatlari",
   "status": "ok",
   "shell": {
-    "diesel": 89.2,
+    "diesel": 89.3,
     "product": "Shell Motorin",
     "updated": true,
     "officialUrl": "https://www.shell.com.tr/suruculer/shell-yakitlari/akaryakit-pompa-satis-fiyatlari.html"
