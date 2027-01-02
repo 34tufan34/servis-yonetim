@@ -1,7 +1,7 @@
 {
   "region": "İstanbul Avrupa",
   "updatedAt": "2027-01-01T17:22:59.261Z",
-  "lastAttemptAt": "2027-01-01T23:36:09.493Z",
+  "lastAttemptAt": "2027-01-02T06:09:40.420Z",
   "priceDate": "2027-01-01",
   "source": "Doviz.com dağıtıcı tablosu",
   "sourceUrl": "https://www.doviz.com/akaryakit-fiyatlari",
@@ -19,6 +19,6 @@
     "officialUrl": "https://www.opet.com.tr/akaryakit-fiyatlari/istanbul-avrupa"
   },
   "errors": {
-    "doviz": "Doviz.com fiyatları alınamadı.\nhttps://www.doviz.com/akaryakit-fiyatlari → Shell veya OPET marka satırı çözümlenemedi.\nhttps://r.jina.ai/http://www.doviz.com/akaryakit-fiyatlari?fresh=1798846569494 → HTTP 401\nhttps://r.jina.ai/https://www.doviz.com/akaryakit-fiyatlari?fresh=1798846569494 → HTTP 401\nhttps://api.allorigins.win/raw?url=https%3A%2F%2Fwww.doviz.com%2Fakaryakit-fiyatlari%3Ffresh%3D1798846569494 → HTTP 522"
+    "doviz": "Doviz.com fiyatları alınamadı.\nhttps://www.doviz.com/akaryakit-fiyatlari → Shell veya OPET marka satırı çözümlenemedi.\nhttps://r.jina.ai/http://www.doviz.com/akaryakit-fiyatlari?fresh=1798870180420 → HTTP 401\nhttps://r.jina.ai/https://www.doviz.com/akaryakit-fiyatlari?fresh=1798870180420 → HTTP 401\nhttps://api.allorigins.win/raw?url=https%3A%2F%2Fwww.doviz.com%2Fakaryakit-fiyatlari%3Ffresh%3D1798870180420 → HTTP 500"
   }
 }
